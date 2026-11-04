@@ -7,3 +7,4 @@ Maintainer: Pod <pod@podpod123.com>
 Author: Pod <pod@podpod123.com>
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0), firmware (<< 9.0)
+Icon: http://repo.podpod123.com/icons/com.podpod123.storeloginfix.png
